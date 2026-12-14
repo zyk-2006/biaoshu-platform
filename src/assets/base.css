@@ -1,0 +1,16 @@
+/* 全局高级感动画 */
+* {
+  box-sizing: border-box;
+}
+.el-card,
+.el-table,
+.el-dialog__body,
+.el-tabs,
+.bid-card {
+  transition: all 0.3s ease;
+}
+.el-card:hover,
+.bid-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,80,255,0.1);
+}
